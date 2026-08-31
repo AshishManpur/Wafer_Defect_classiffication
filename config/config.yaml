@@ -1,0 +1,39 @@
+dataset:
+  raw_path: dataset/raw
+  processed_path: dataset/processed
+  splits_path: dataset/splits
+
+  image:
+    size: 128
+    extensions: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"]
+
+preprocessing:
+  overwrite: true
+  target_per_class: 500
+  seed: 42
+
+  augment:
+    enabled: true
+    flip_horizontal: true
+    flip_vertical: true
+    rotate_degrees: [-12, -7, -3, 3, 7, 12]
+    brightness_delta: [-35, -20, -10, 10, 20, 35]
+    contrast_alpha: [0.75, 0.85, 1.15, 1.25]
+
+split:
+  enabled: true
+  train: 0.7
+  val: 0.15
+  test: 0.15
+  seed: 42
+
+training:
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.0003
+  num_workers: 2
+  seed: 42
+
+model:
+  name: edge_defect_cnn_tf
+  pretrained: false

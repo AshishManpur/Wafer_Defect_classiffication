@@ -1,0 +1,30 @@
+# Datasets / image data (never commit)
+dataset/
+Dataset1/
+Dataset2/
+Dataset3/
+test_images/
+
+# Image files anywhere
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.gif
+*.webp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
